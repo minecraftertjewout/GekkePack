@@ -1,0 +1,13 @@
+name = "Sable: Sublevel Detection"
+filename = "sable_sublevel_detection-1.1.jar"
+side = "both"
+
+[download]
+hash-format = "sha1"
+hash = "753f9bd90e1d0a82e8b496f5ee28ff46a4f76091"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 8819525
+project-id = 1669998

@@ -1,0 +1,13 @@
+name = "Create Aeronautics: Sable Mass Mod Compatibility"
+filename = "massweightcompat-1.0.2+1.21.1.zip"
+side = "both"
+
+[download]
+hash-format = "sha1"
+hash = "e2aa9fb6f77fa1fd6fd1e10e968c839272ba68f3"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 8177900
+project-id = 1557718
