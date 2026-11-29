@@ -450,11 +450,6 @@ hash = "61d8fd8aa49e36297d4f7f8cde7dcbd2a399b84ca2f887238524087a1000c318"
 metafile = true
 
 [[files]]
-file = "mods/sable-entity-weight.pw.toml"
-hash = "d3fa50bbf47872650dc464a758732e498fb0bac56e08a004a7996c9cb773c8bc"
-metafile = true
-
-[[files]]
 file = "mods/sable-physics-compat.pw.toml"
 hash = "785cb5e2c385cdf779f3ced160e0ca85a2d12f139240ed5cee86242efd5ba565"
 metafile = true
