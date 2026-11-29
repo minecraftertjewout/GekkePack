@@ -535,11 +535,6 @@ hash = "27dadd4dde0fb4a173c20bec47353083030cce226af17b4f189a0edd252a6d7b"
 metafile = true
 
 [[files]]
-file = "mods/vista-aeronautics-fix.pw.toml"
-hash = "72010b09a0bf4d7622d86bae25852c88d71f7259eea2d1c6955b90af4935b682"
-metafile = true
-
-[[files]]
 file = "mods/vista_tv.pw.toml"
 hash = "45846eb3dc676bae24a193bd93c0cd4c6aaadb71138885e23cfde057f1dd15b0"
 metafile = true
