@@ -540,6 +540,16 @@ hash = "27dadd4dde0fb4a173c20bec47353083030cce226af17b4f189a0edd252a6d7b"
 metafile = true
 
 [[files]]
+file = "mods/veil-bonk.pw.toml"
+hash = "3ca3acc3ab48292b58eadc3b3cc046f6c58f50380ce55c64ec8f34116338d13f"
+metafile = true
+
+[[files]]
+file = "mods/veil-lib.pw.toml"
+hash = "40de00f6ea9aaf794eab1d5008d42926c5666f729f03afb16e7aba17aed54ddd"
+metafile = true
+
+[[files]]
 file = "mods/veil.pw.toml"
 hash = "475a240821a858455d59d6e703a209a18bc24d692b4a2716dc42b46c558ffc83"
 metafile = true
