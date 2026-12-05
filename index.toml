@@ -395,6 +395,11 @@ hash = "51e129832b04acd57da470fc41725bad5e101b6a6b1d4901fd8ea7a92b14e13d"
 metafile = true
 
 [[files]]
+file = "mods/loconautics.pw.toml"
+hash = "b97fa78751befd774cd1305b9d59afb75a3a8bdf42086b52845096dde1c8ce46"
+metafile = true
+
+[[files]]
 file = "mods/man-of-many-planes.pw.toml"
 hash = "cb3339242a641dcc82c446ac5ea5da84d6f40f023cea5da617044d3f3f2ab9a5"
 metafile = true
