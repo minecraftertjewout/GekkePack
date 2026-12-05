@@ -545,6 +545,11 @@ hash = "27dadd4dde0fb4a173c20bec47353083030cce226af17b4f189a0edd252a6d7b"
 metafile = true
 
 [[files]]
+file = "mods/veil.pw.toml"
+hash = "475a240821a858455d59d6e703a209a18bc24d692b4a2716dc42b46c558ffc83"
+metafile = true
+
+[[files]]
 file = "mods/vista_tv.pw.toml"
 hash = "dd13669d249e3618292a99bb93ca6d2e8b8302d1d2ff8e3e23645e367837821a"
 metafile = true
