@@ -495,6 +495,11 @@ hash = "86620a1b89b9f8419d1ecc28455b351e4cd0c35471ea9bc307c2f349bbfff48d"
 metafile = true
 
 [[files]]
+file = "mods/sodium-veil-fix.pw.toml"
+hash = "53b80225b67567aa46aeb074e5cbacf996bbaaee4ca529e05fa9043162291af8"
+metafile = true
+
+[[files]]
 file = "mods/sodium.pw.toml"
 hash = "e6821991cf8e447f25b405812ab12ae78a6ff1223d3af2cca90826f1b6a8bdaa"
 metafile = true

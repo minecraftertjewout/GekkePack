@@ -1,0 +1,13 @@
+name = "sodium veil fix"
+filename = "veilsodiumfix-1.0.4.jar"
+side = "both"
+
+[download]
+hash-format = "sha1"
+hash = "3a28df0b4d6ccb1f068bfbb0a9a83ff368c656d4"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 9825056
+project-id = 1832448
